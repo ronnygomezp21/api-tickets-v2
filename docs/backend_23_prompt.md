@@ -1,0 +1,1 @@
+Para hacer uso del middleware que creamos necesito que en archivo app hagas uso del middlware de error, ten en cuenta que esto tiene que estar despues de las rutas que hayamos definido, por el motivo de que se tenga que capturar alguna excepcion generado en los servicios o validacion de datos.  
